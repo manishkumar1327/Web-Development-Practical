@@ -1,0 +1,8 @@
+body { margin: 0; font-family: Arial, sans-serif; color: #2b1d4a; background: #f4f1fb; }
+nav { background: #2b1d4a; padding: 14px; text-align: center; }
+nav a { color: #fff; margin: 0 10px; }
+nav a:hover { color: #ffcf4a; }
+img { display: block; width: 100%; height: auto; }
+main { max-width: 700px; margin: auto; padding: 16px; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { border: 1px solid #b9add8; padding: 8px; text-align: left; }

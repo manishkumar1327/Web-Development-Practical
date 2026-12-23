@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; background: #e8eef7; color: #1c2a44; padding: 16px; }
+main { max-width: 440px; margin: auto; background: #fff; padding: 24px; border-radius: 8px; }
+label { display: block; margin-top: 12px; }
+input, select { width: 100%; padding: 8px; box-sizing: border-box; }
+.check input { width: auto; }
+button { margin-top: 16px; padding: 9px 20px; cursor: pointer; }
